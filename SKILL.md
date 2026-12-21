@@ -16,5 +16,7 @@ description: Turn a script or idea into pre-production paperwork for an indie fi
 5. **Budget outline**: heads only (cast, crew, equipment, locations, food, travel, post). Ask for the user's real numbers; do not invent prices.
 6. **Risk list**: top five risks and a fallback for each.
 
+Use `references/scheduling-rules.md`, `references/budget-heads.md` and `references/risk-checklist.md` when building the schedule, budget outline and risk list.
+
 ## Output
 Markdown tables, or CSV if asked. End with `Next step:` one line.

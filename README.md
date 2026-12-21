@@ -10,6 +10,10 @@ An original AI-assistant skill that turns a script or idea into **pre-production
 ## Files
 - `SKILL.md` - the skill
 - `references/shot-vocabulary.md` - shot abbreviations
+- `references/scheduling-rules.md` - scheduling rules of thumb
+- `references/budget-heads.md` - budget outline heads
+- `references/risk-checklist.md` - common risks and fallbacks
+- `examples/sample-request-and-output.md` - what a good answer looks like
 
 ## License
 MIT. Original text. Issues and pull requests welcome.
